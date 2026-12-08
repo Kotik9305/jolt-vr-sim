@@ -1,0 +1,72 @@
+[gd_scene format=3 uid="uid://do1vypft4m7ug"]
+
+[ext_resource type="Script" uid="uid://lqfkg57ki41e" path="res://scenes/lab_main.gd" id="1_main"]
+[ext_resource type="Script" uid="uid://d3o2im35aj8va" path="res://core/lab_world.gd" id="2_world"]
+[ext_resource type="PackedScene" uid="uid://dhgktic0j7dki" path="res://scenes/lab/Platform.tscn" id="3_platform"]
+[ext_resource type="PackedScene" uid="uid://decl0kcf44w0s" path="res://scenes/lab/Workstation.tscn" id="4_workstation"]
+[ext_resource type="PackedScene" uid="uid://q5fhot1lpy2d" path="res://scenes/lab/ObjectShelf.tscn" id="5_shelf"]
+[ext_resource type="PackedScene" path="res://scenes/lab/Sandbox.tscn" id="6_sandbox"]
+[ext_resource type="PackedScene" path="res://scenes/lab/Player.tscn" id="7_player"]
+[ext_resource type="PackedScene" uid="uid://bmi3v6x0c5kc1" path="res://ui/LabShell.tscn" id="8_shell"]
+[ext_resource type="PackedScene" path="res://scenes/lab/OrbitRig.tscn" id="9_orbit"]
+[ext_resource type="Script" uid="uid://b1h53j6rl7x8y" path="res://interaction/input_router.gd" id="10_router"]
+[ext_resource type="Script" uid="uid://ee3f2malj2q8" path="res://player/camera_director.gd" id="11_director"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_lab"]
+sky_horizon_color = Color(0.58, 0.65, 0.74, 1)
+ground_bottom_color = Color(0.18, 0.2, 0.24, 1)
+ground_horizon_color = Color(0.45, 0.48, 0.53, 1)
+sun_angle_max = 18.0
+
+[sub_resource type="Sky" id="Sky_lab"]
+sky_material = SubResource("ProceduralSkyMaterial_lab")
+
+[sub_resource type="Environment" id="Environment_lab"]
+background_mode = 2
+sky = SubResource("Sky_lab")
+ambient_light_source = 3
+ambient_light_energy = 0.78
+tonemap_mode = 2
+glow_enabled = true
+glow_intensity = 0.35
+
+[node name="Lab" type="Node3D" unique_id=428194452]
+script = ExtResource("1_main")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=321358995]
+environment = SubResource("Environment_lab")
+
+[node name="Sun" type="DirectionalLight3D" parent="." unique_id=1212251513]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 3, 0)
+light_energy = 1.15
+shadow_enabled = true
+
+[node name="LabWorld" type="Node3D" parent="." unique_id=448708748]
+script = ExtResource("2_world")
+
+[node name="BodyRoot" type="Node3D" parent="LabWorld" unique_id=865727355]
+
+[node name="Platform" parent="LabWorld/BodyRoot" unique_id=322054554 instance=ExtResource("3_platform")]
+
+[node name="Workstations" type="Node3D" parent="LabWorld/BodyRoot" unique_id=587246227]
+
+[node name="InclineStand" parent="LabWorld/BodyRoot/Workstations" unique_id=1911366481 instance=ExtResource("4_workstation")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+
+[node name="ObjectShelf" parent="LabWorld/BodyRoot" unique_id=354722038 instance=ExtResource("5_shelf")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 4.4233494, 0, -3)
+
+[node name="SandboxRoot" parent="LabWorld/BodyRoot" unique_id=2004777485 instance=ExtResource("6_sandbox")]
+
+[node name="Player" parent="LabWorld/BodyRoot" unique_id=729608348 instance=ExtResource("7_player")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 3.4)
+
+[node name="LabShell" parent="." unique_id=1623251163 instance=ExtResource("8_shell")]
+
+[node name="OrbitRig" parent="." unique_id=676892074 instance=ExtResource("9_orbit")]
+
+[node name="InputRouter" type="Node" parent="." unique_id=304193147]
+script = ExtResource("10_router")
+
+[node name="CameraDirector" type="Node" parent="." unique_id=1704134866]
+script = ExtResource("11_director")

@@ -1,0 +1,591 @@
+[gd_scene format=3 uid="uid://bmi3v6x0c5kc1"]
+
+[ext_resource type="Script" uid="uid://cd58dh66jjcfk" path="res://ui/lab_shell.gd" id="1_xmpd1"]
+[ext_resource type="PackedScene" path="res://ui/Crosshair.tscn" id="2_pqx8p"]
+[ext_resource type="PackedScene" path="res://ui/DebugMonitor.tscn" id="4_5myy5"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jtwdb"]
+content_margin_left = 18.0
+content_margin_top = 14.0
+content_margin_right = 18.0
+content_margin_bottom = 14.0
+bg_color = Color(0.045, 0.06, 0.085, 0.93)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.3, 0.45, 0.6, 0.55)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_eftbi"]
+content_margin_left = 18.0
+content_margin_top = 14.0
+content_margin_right = 18.0
+content_margin_bottom = 14.0
+bg_color = Color(0.045, 0.06, 0.085, 0.93)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.3, 0.45, 0.6, 0.55)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tcgtd"]
+content_margin_left = 18.0
+content_margin_top = 14.0
+content_margin_right = 18.0
+content_margin_bottom = 14.0
+bg_color = Color(0.045, 0.06, 0.085, 0.93)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.3, 0.45, 0.6, 0.55)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[node name="LabShell" type="CanvasLayer" unique_id=924727562]
+layer = 10
+script = ExtResource("1_xmpd1")
+
+[node name="Root" type="Control" parent="." unique_id=652353544]
+unique_name_in_owner = true
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="ModeLabel" type="Label" parent="Root" unique_id=880987239]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 26.0
+offset_top = 18.0
+offset_right = 26.0
+offset_bottom = 18.0
+theme_override_colors/font_color = Color(0.9, 0.93, 0.97, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 19
+text = "ФИЗИЧЕСКАЯ ЛАБОРАТОРИЯ"
+
+[node name="ModeSubtitle" type="Label" parent="Root" unique_id=334363479]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 28.0
+offset_top = 45.0
+offset_right = 28.0
+offset_bottom = 45.0
+theme_override_colors/font_color = Color(0.64, 0.71, 0.8, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 13
+text = "Jolt · механика · открытая платформа"
+
+[node name="ControlsLabel" type="Label" parent="Root" unique_id=1937848750]
+unique_name_in_owner = true
+layout_mode = 0
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 28.0
+offset_top = -40.0
+offset_right = 1500.0
+offset_bottom = -18.0
+theme_override_colors/font_color = Color(0.64, 0.71, 0.8, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 13
+text = "WASD — ходьба   ·   Shift — бег   ·   E — стенд   ·   ЛКМ — взять образец   ·   R — сброс   ·   F3 — монитор   ·   Esc — меню"
+
+[node name="Crosshair" parent="Root" unique_id=1012839127 instance=ExtResource("2_pqx8p")]
+
+[node name="Prompt" type="PanelContainer" parent="Root" unique_id=1615337799]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -360.0
+offset_top = -90.0
+offset_right = 360.0
+offset_bottom = -38.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_jtwdb")
+
+[node name="PromptLabel" type="Label" parent="Root/Prompt" unique_id=832900608]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.9, 0.93, 0.97, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 16
+horizontal_alignment = 1
+
+[node name="WorkPanel" type="PanelContainer" parent="Root" unique_id=1824729938]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(380, 0)
+layout_mode = 0
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -404.0
+offset_top = 64.0
+offset_right = -24.0
+offset_bottom = 700.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_eftbi")
+
+[node name="WorkScroll" type="ScrollContainer" parent="Root/WorkPanel" unique_id=1361136577]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(340, 0)
+layout_mode = 2
+horizontal_scroll_mode = 0
+
+[node name="WorkContent" type="VBoxContainer" parent="Root/WorkPanel/WorkScroll" unique_id=269535460]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(332, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 7
+
+[node name="WorkTitle" type="Label" parent="Root/WorkPanel/WorkScroll/WorkContent" unique_id=1935744148]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.9, 0.93, 0.97, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 24
+text = "Стенд"
+
+[node name="WorkSubtitle" type="Label" parent="Root/WorkPanel/WorkScroll/WorkContent" unique_id=1130605625]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.42, 0.78, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 14
+
+[node name="TopSeparator" type="HSeparator" parent="Root/WorkPanel/WorkScroll/WorkContent" unique_id=299788250]
+layout_mode = 2
+
+[node name="ObjectRow" type="HBoxContainer" parent="Root/WorkPanel/WorkScroll/WorkContent" unique_id=1113735488]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="ObjectCaption" type="Label" parent="Root/WorkPanel/WorkScroll/WorkContent/ObjectRow" unique_id=57532369]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.64, 0.71, 0.8, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 14
+text = "Объект"
+
+[node name="ObjectOption" type="OptionButton" parent="Root/WorkPanel/WorkScroll/WorkContent/ObjectRow" unique_id=134567512]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(210, 30)
+layout_mode = 2
+
+[node name="AngleRow" type="HBoxContainer" parent="Root/WorkPanel/WorkScroll/WorkContent" unique_id=1564569501]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="AngleCaption" type="Label" parent="Root/WorkPanel/WorkScroll/WorkContent/AngleRow" unique_id=1696141081]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.64, 0.71, 0.8, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 13
+text = "Угол наклона"
+
+[node name="AngleValue" type="Label" parent="Root/WorkPanel/WorkScroll/WorkContent/AngleRow" unique_id=1742893236]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.9, 0.93, 0.97, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 14
+text = "20°"
+horizontal_alignment = 2
+
+[node name="AngleSlider" type="HSlider" parent="Root/WorkPanel/WorkScroll/WorkContent" unique_id=1670776795]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+min_value = 15.0
+max_value = 35.0
+value = 20.0
+
+[node name="MuRow" type="HBoxContainer" parent="Root/WorkPanel/WorkScroll/WorkContent" unique_id=875741029]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="MuCaption" type="Label" parent="Root/WorkPanel/WorkScroll/WorkContent/MuRow" unique_id=790303329]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.64, 0.71, 0.8, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 13
+text = "Трение μ"
+
+[node name="MuValue" type="Label" parent="Root/WorkPanel/WorkScroll/WorkContent/MuRow" unique_id=115755022]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.9, 0.93, 0.97, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 14
+text = "0.20"
+horizontal_alignment = 2
+
+[node name="MuSlider" type="HSlider" parent="Root/WorkPanel/WorkScroll/WorkContent" unique_id=860205790]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+max_value = 0.6
+step = 0.01
+value = 0.2
+
+[node name="MassRow" type="HBoxContainer" parent="Root/WorkPanel/WorkScroll/WorkContent" unique_id=1317855614]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="MassCaption" type="Label" parent="Root/WorkPanel/WorkScroll/WorkContent/MassRow" unique_id=1472185839]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.64, 0.71, 0.8, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 13
+text = "Масса, кг"
+
+[node name="MassValue" type="Label" parent="Root/WorkPanel/WorkScroll/WorkContent/MassRow" unique_id=407182341]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.9, 0.93, 0.97, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 14
+text = "2.0"
+horizontal_alignment = 2
+
+[node name="MassSlider" type="HSlider" parent="Root/WorkPanel/WorkScroll/WorkContent" unique_id=929847488]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+min_value = 0.1
+max_value = 10.0
+step = 0.1
+value = 2.0
+
+[node name="SensorSeparator" type="HSeparator" parent="Root/WorkPanel/WorkScroll/WorkContent" unique_id=328965154]
+layout_mode = 2
+
+[node name="SensorCaption" type="Label" parent="Root/WorkPanel/WorkScroll/WorkContent" unique_id=1603006848]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.64, 0.71, 0.8, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 13
+text = "Датчики вдоль доски"
+
+[node name="SensorARow" type="HBoxContainer" parent="Root/WorkPanel/WorkScroll/WorkContent" unique_id=31598346]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="SensorACaption" type="Label" parent="Root/WorkPanel/WorkScroll/WorkContent/SensorARow" unique_id=312030306]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.64, 0.71, 0.8, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 13
+text = "Датчик A"
+
+[node name="SensorAValue" type="Label" parent="Root/WorkPanel/WorkScroll/WorkContent/SensorARow" unique_id=927948087]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.9, 0.93, 0.97, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 14
+text = "1.17 м"
+horizontal_alignment = 2
+
+[node name="SensorASlider" type="HSlider" parent="Root/WorkPanel/WorkScroll/WorkContent" unique_id=600059096]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+min_value = 0.58
+max_value = 1.25
+step = 0.01
+value = 1.17
+
+[node name="SensorBRow" type="HBoxContainer" parent="Root/WorkPanel/WorkScroll/WorkContent" unique_id=1330760697]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="SensorBCaption" type="Label" parent="Root/WorkPanel/WorkScroll/WorkContent/SensorBRow" unique_id=11673659]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.64, 0.71, 0.8, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 13
+text = "Датчик B"
+
+[node name="SensorBValue" type="Label" parent="Root/WorkPanel/WorkScroll/WorkContent/SensorBRow" unique_id=981218309]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.9, 0.93, 0.97, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 14
+text = "0.62 м"
+horizontal_alignment = 2
+
+[node name="SensorBSlider" type="HSlider" parent="Root/WorkPanel/WorkScroll/WorkContent" unique_id=348577255]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+min_value = 0.18
+max_value = 1.1
+step = 0.01
+value = 0.62
+
+[node name="Actions" type="HBoxContainer" parent="Root/WorkPanel/WorkScroll/WorkContent" unique_id=1948902065]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="StartButton" type="Button" parent="Root/WorkPanel/WorkScroll/WorkContent/Actions" unique_id=1422078554]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 38)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Запустить"
+
+[node name="ExperimentResetButton" type="Button" parent="Root/WorkPanel/WorkScroll/WorkContent/Actions" unique_id=634230960]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 38)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Сбросить"
+
+[node name="ExitButton" type="Button" parent="Root/WorkPanel/WorkScroll/WorkContent/Actions" unique_id=24544945]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 38)
+layout_mode = 2
+text = "Вернуться на площадку"
+
+[node name="ExperimentStatus" type="Label" parent="Root/WorkPanel/WorkScroll/WorkContent" unique_id=17680300]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.64, 0.71, 0.8, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 14
+text = "Готов к запуску"
+
+[node name="WorkBody" type="Label" parent="Root/WorkPanel/WorkScroll/WorkContent" unique_id=2055942909]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(320, 94)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.64, 0.71, 0.8, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 13
+autowrap_mode = 3
+
+[node name="ForceLabel" type="Label" parent="Root/WorkPanel/WorkScroll/WorkContent" unique_id=1990727448]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.48, 0.82, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 12
+autowrap_mode = 3
+
+[node name="RecordSeparator" type="HSeparator" parent="Root/WorkPanel/WorkScroll/WorkContent" unique_id=1645579629]
+layout_mode = 2
+
+[node name="RecordRow" type="HBoxContainer" parent="Root/WorkPanel/WorkScroll/WorkContent" unique_id=364028998]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="RecordLabel" type="Label" parent="Root/WorkPanel/WorkScroll/WorkContent/RecordRow" unique_id=2054346267]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.64, 0.71, 0.8, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 12
+text = "Запись появится после запуска"
+autowrap_mode = 3
+
+[node name="ReplayButton" type="Button" parent="Root/WorkPanel/WorkScroll/WorkContent/RecordRow" unique_id=1328421443]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(104, 32)
+layout_mode = 2
+disabled = true
+text = "Повторить"
+
+[node name="ReplayBox" type="VBoxContainer" parent="Root/WorkPanel/WorkScroll/WorkContent" unique_id=1171810245]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 5
+
+[node name="ReplayTimeLabel" type="Label" parent="Root/WorkPanel/WorkScroll/WorkContent/ReplayBox" unique_id=73362933]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.42, 0.78, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 12
+text = "Кадр 0 / 0 · t 0.000 с"
+
+[node name="ReplaySlider" type="HSlider" parent="Root/WorkPanel/WorkScroll/WorkContent/ReplayBox" unique_id=971320713]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+max_value = 1.0
+
+[node name="ReplayActions" type="HBoxContainer" parent="Root/WorkPanel/WorkScroll/WorkContent/ReplayBox" unique_id=1609421758]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 5
+
+[node name="ReplayPlay" type="Button" parent="Root/WorkPanel/WorkScroll/WorkContent/ReplayBox/ReplayActions" unique_id=1550711109]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(42, 32)
+layout_mode = 2
+text = "▶"
+
+[node name="ReplayStepBack" type="Button" parent="Root/WorkPanel/WorkScroll/WorkContent/ReplayBox/ReplayActions" unique_id=765436461]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(42, 32)
+layout_mode = 2
+text = "−1"
+
+[node name="ReplayStepForward" type="Button" parent="Root/WorkPanel/WorkScroll/WorkContent/ReplayBox/ReplayActions" unique_id=1847712828]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(42, 32)
+layout_mode = 2
+text = "+1"
+
+[node name="ReplayExit" type="Button" parent="Root/WorkPanel/WorkScroll/WorkContent/ReplayBox/ReplayActions" unique_id=1820025153]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 32)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "К опыту"
+
+[node name="Hint" type="Label" parent="Root/WorkPanel/WorkScroll/WorkContent" unique_id=1169488543]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.64, 0.71, 0.8, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 12
+text = "R — сбросить · Esc — выйти"
+
+[node name="DebugMonitor" parent="Root" unique_id=690367548 instance=ExtResource("4_5myy5")]
+
+[node name="Menu" type="Control" parent="Root" unique_id=1548705726]
+unique_name_in_owner = true
+visible = false
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="Dim" type="ColorRect" parent="Root/Menu" unique_id=70814420]
+unique_name_in_owner = true
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0.01, 0.015, 0.025, 0.72)
+
+[node name="MenuPanel" type="PanelContainer" parent="Root/Menu" unique_id=489869298]
+unique_name_in_owner = true
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -220.0
+offset_top = -190.0
+offset_right = 220.0
+offset_bottom = 190.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_tcgtd")
+
+[node name="MenuBox" type="VBoxContainer" parent="Root/Menu/MenuPanel" unique_id=1027975142]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="MenuTitle" type="Label" parent="Root/Menu/MenuPanel/MenuBox" unique_id=209531900]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.9, 0.93, 0.97, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 30
+text = "Пауза"
+horizontal_alignment = 1
+
+[node name="MenuSubtitle" type="Label" parent="Root/Menu/MenuPanel/MenuBox" unique_id=391089802]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.64, 0.71, 0.8, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 14
+text = "Симуляция приостановлена"
+horizontal_alignment = 1
+
+[node name="MenuSeparator" type="HSeparator" parent="Root/Menu/MenuPanel/MenuBox" unique_id=2129290011]
+layout_mode = 2
+
+[node name="MenuContinue" type="Button" parent="Root/Menu/MenuPanel/MenuBox" unique_id=711852410]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 46)
+layout_mode = 2
+text = "Продолжить"
+
+[node name="MenuReset" type="Button" parent="Root/Menu/MenuPanel/MenuBox" unique_id=1254512742]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 46)
+layout_mode = 2
+text = "Сбросить предметы и полку"
+
+[node name="MenuQuit" type="Button" parent="Root/Menu/MenuPanel/MenuBox" unique_id=1197389165]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 46)
+layout_mode = 2
+text = "Выйти из игры"
+
+[node name="Fade" type="ColorRect" parent="Root" unique_id=1925473365]
+unique_name_in_owner = true
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+color = Color(0, 0, 0, 0)

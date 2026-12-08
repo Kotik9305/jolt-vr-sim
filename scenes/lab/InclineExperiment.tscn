@@ -1,0 +1,298 @@
+[gd_scene format=3 uid="uid://2rnkimcl0uqq"]
+
+[ext_resource type="Script" uid="uid://bqx7qer4xh1gg" path="res://experiments/incline_experiment.gd" id="1_sleum"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_3tw0l"]
+friction = 0.2
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_kpoog"]
+size = Vector3(1.35, 0.07, 0.36)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ej3jf"]
+albedo_color = Color(0.58, 0.42, 0.25, 1)
+roughness = 0.72
+
+[sub_resource type="BoxMesh" id="BoxMesh_5gifp"]
+size = Vector3(1.35, 0.07, 0.36)
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_3wto5"]
+friction = 0.8
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_35gou"]
+size = Vector3(0.03, 0.1, 0.24)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_t2jnd"]
+albedo_color = Color(0.18, 0.22, 0.28, 1)
+roughness = 0.72
+
+[sub_resource type="BoxMesh" id="BoxMesh_awmdi"]
+size = Vector3(0.03, 0.1, 0.24)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gg54n"]
+albedo_color = Color(0.2625, 0.7125, 0.41250002, 1)
+roughness = 0.45
+
+[sub_resource type="BoxMesh" id="BoxMesh_x8i8h"]
+size = Vector3(0.022, 0.24, 0.022)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2x3p6"]
+albedo_color = Color(0.2625, 0.7125, 0.41250002, 1)
+roughness = 0.45
+
+[sub_resource type="BoxMesh" id="BoxMesh_nesli"]
+size = Vector3(0.022, 0.24, 0.022)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_jchuq"]
+albedo_color = Color(0.2975, 0.8075, 0.46750003, 1)
+roughness = 0.45
+
+[sub_resource type="BoxMesh" id="BoxMesh_whgjl"]
+size = Vector3(0.022, 0.022, 0.42)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_sqwpf"]
+albedo_color = Color(0.35, 0.95, 0.55, 1)
+roughness = 0.45
+emission_enabled = true
+emission = Color(0.35, 0.95, 0.55, 1)
+emission_energy_multiplier = 1.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_ccjau"]
+size = Vector3(0.008, 0.008, 0.42)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bv4p1"]
+albedo_color = Color(0.2625, 0.5625, 0.75, 1)
+roughness = 0.45
+
+[sub_resource type="BoxMesh" id="BoxMesh_feuhc"]
+size = Vector3(0.022, 0.24, 0.022)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1m68l"]
+albedo_color = Color(0.2625, 0.5625, 0.75, 1)
+roughness = 0.45
+
+[sub_resource type="BoxMesh" id="BoxMesh_agnya"]
+size = Vector3(0.022, 0.24, 0.022)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_j45j7"]
+albedo_color = Color(0.2975, 0.63750005, 0.85, 1)
+roughness = 0.45
+
+[sub_resource type="BoxMesh" id="BoxMesh_4k4ab"]
+size = Vector3(0.022, 0.022, 0.42)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_cwl0f"]
+albedo_color = Color(0.35, 0.75, 1, 1)
+roughness = 0.45
+emission_enabled = true
+emission = Color(0.35, 0.75, 1, 1)
+emission_energy_multiplier = 1.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_vs2ba"]
+size = Vector3(0.008, 0.008, 0.42)
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_2i3dk"]
+friction = 0.65
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_snweu"]
+size = Vector3(0.36, 0.006, 0.42)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ua7hq"]
+albedo_color = Color(0.16, 0.2, 0.25, 1)
+roughness = 0.72
+
+[sub_resource type="BoxMesh" id="BoxMesh_2wqn1"]
+size = Vector3(0.36, 0.006, 0.42)
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_fhvp7"]
+friction = 0.65
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_tyr8g"]
+size = Vector3(0.36, 0.13, 0.028)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fr3ro"]
+albedo_color = Color(0.16, 0.2, 0.25, 1)
+roughness = 0.72
+
+[sub_resource type="BoxMesh" id="BoxMesh_c1dn2"]
+size = Vector3(0.36, 0.13, 0.028)
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_3l3kh"]
+friction = 0.65
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_tw65h"]
+size = Vector3(0.36, 0.13, 0.028)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lvrsg"]
+albedo_color = Color(0.16, 0.2, 0.25, 1)
+roughness = 0.72
+
+[sub_resource type="BoxMesh" id="BoxMesh_usq05"]
+size = Vector3(0.36, 0.13, 0.028)
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_38v4q"]
+friction = 0.65
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_crxmk"]
+size = Vector3(0.028, 0.13, 0.42)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2h6l2"]
+albedo_color = Color(0.16, 0.2, 0.25, 1)
+roughness = 0.72
+
+[sub_resource type="BoxMesh" id="BoxMesh_akmft"]
+size = Vector3(0.028, 0.13, 0.42)
+
+[node name="InclineExperiment" type="Node3D" unique_id=1664524771]
+script = ExtResource("1_sleum")
+
+[node name="InclinePivot" type="Node3D" parent="." unique_id=1495406743]
+transform = Transform3D(0.9396926, -0.34202012, 0, 0.34202012, 0.9396926, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="InclineBoard" type="StaticBody3D" parent="InclinePivot" unique_id=1710706958]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.675, -0.035, 0)
+collision_mask = 4294967295
+physics_material_override = SubResource("PhysicsMaterial_3tw0l")
+metadata/pivot_local = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.675, -0.035, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="InclinePivot/InclineBoard" unique_id=2018445652]
+shape = SubResource("BoxShape3D_kpoog")
+
+[node name="AutoVisual" type="MeshInstance3D" parent="InclinePivot/InclineBoard" unique_id=1062302661]
+material_override = SubResource("StandardMaterial3D_ej3jf")
+mesh = SubResource("BoxMesh_5gifp")
+
+[node name="InclineStopper" type="StaticBody3D" parent="InclinePivot" unique_id=792588530]
+transform = Transform3D(1.0000001, 0, 0, 0, 1.0000001, 0, 0, 0, 1, 1.0640001, 0.05000019, 0)
+collision_mask = 4294967295
+physics_material_override = SubResource("PhysicsMaterial_3wto5")
+metadata/pivot_local = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.064, 0.05, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="InclinePivot/InclineStopper" unique_id=1026403084]
+shape = SubResource("BoxShape3D_35gou")
+
+[node name="AutoVisual" type="MeshInstance3D" parent="InclinePivot/InclineStopper" unique_id=1720835407]
+material_override = SubResource("StandardMaterial3D_t2jnd")
+mesh = SubResource("BoxMesh_awmdi")
+
+[node name="GateA" type="Node3D" parent="InclinePivot" unique_id=719064252]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.17, 0, 0)
+
+[node name="PostL" type="MeshInstance3D" parent="InclinePivot/GateA" unique_id=642328515]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.12, -0.21)
+material_override = SubResource("StandardMaterial3D_gg54n")
+mesh = SubResource("BoxMesh_x8i8h")
+
+[node name="PostR" type="MeshInstance3D" parent="InclinePivot/GateA" unique_id=1266298162]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.12, 0.21)
+material_override = SubResource("StandardMaterial3D_2x3p6")
+mesh = SubResource("BoxMesh_nesli")
+
+[node name="Bar" type="MeshInstance3D" parent="InclinePivot/GateA" unique_id=1501388880]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.24, 0)
+material_override = SubResource("StandardMaterial3D_jchuq")
+mesh = SubResource("BoxMesh_whgjl")
+
+[node name="Beam" type="MeshInstance3D" parent="InclinePivot/GateA" unique_id=1996295307]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.063999996, 0)
+material_override = SubResource("StandardMaterial3D_sqwpf")
+mesh = SubResource("BoxMesh_ccjau")
+
+[node name="Label" type="Label3D" parent="InclinePivot/GateA" unique_id=782553610]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.34, 0)
+pixel_size = 0.0018
+billboard = 1
+modulate = Color(0.35, 0.95, 0.55, 1)
+outline_modulate = Color(0.02, 0.03, 0.05, 1)
+text = "A"
+font_size = 42
+outline_size = 7
+
+[node name="GateB" type="Node3D" parent="InclinePivot" unique_id=1820775439]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.62, 0, 0)
+
+[node name="PostL" type="MeshInstance3D" parent="InclinePivot/GateB" unique_id=113429778]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.12, -0.21)
+material_override = SubResource("StandardMaterial3D_bv4p1")
+mesh = SubResource("BoxMesh_feuhc")
+
+[node name="PostR" type="MeshInstance3D" parent="InclinePivot/GateB" unique_id=1135603761]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.12, 0.21)
+material_override = SubResource("StandardMaterial3D_1m68l")
+mesh = SubResource("BoxMesh_agnya")
+
+[node name="Bar" type="MeshInstance3D" parent="InclinePivot/GateB" unique_id=164157085]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.24, 0)
+material_override = SubResource("StandardMaterial3D_j45j7")
+mesh = SubResource("BoxMesh_4k4ab")
+
+[node name="Beam" type="MeshInstance3D" parent="InclinePivot/GateB" unique_id=1262082551]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.063999996, 0)
+material_override = SubResource("StandardMaterial3D_cwl0f")
+mesh = SubResource("BoxMesh_vs2ba")
+
+[node name="Label" type="Label3D" parent="InclinePivot/GateB" unique_id=1408896959]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.34, 0)
+pixel_size = 0.0018
+billboard = 1
+modulate = Color(0.35, 0.75, 1, 1)
+outline_modulate = Color(0.02, 0.03, 0.05, 1)
+text = "B"
+font_size = 42
+outline_size = 7
+
+[node name="CatchTrayFloor" type="StaticBody3D" parent="." unique_id=1117313271]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.19, 0.003, 0)
+collision_mask = 4294967295
+physics_material_override = SubResource("PhysicsMaterial_2i3dk")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="CatchTrayFloor" unique_id=1435048932]
+shape = SubResource("BoxShape3D_snweu")
+
+[node name="AutoVisual" type="MeshInstance3D" parent="CatchTrayFloor" unique_id=433166202]
+material_override = SubResource("StandardMaterial3D_ua7hq")
+mesh = SubResource("BoxMesh_2wqn1")
+
+[node name="CatchTrayLeft" type="StaticBody3D" parent="." unique_id=1040757771]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.19, 0.065, -0.196)
+collision_mask = 4294967295
+physics_material_override = SubResource("PhysicsMaterial_fhvp7")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="CatchTrayLeft" unique_id=1969887529]
+shape = SubResource("BoxShape3D_tyr8g")
+
+[node name="AutoVisual" type="MeshInstance3D" parent="CatchTrayLeft" unique_id=1309322914]
+material_override = SubResource("StandardMaterial3D_fr3ro")
+mesh = SubResource("BoxMesh_c1dn2")
+
+[node name="CatchTrayRight" type="StaticBody3D" parent="." unique_id=1932285120]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.19, 0.065, 0.196)
+collision_mask = 4294967295
+physics_material_override = SubResource("PhysicsMaterial_3l3kh")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="CatchTrayRight" unique_id=1727271780]
+shape = SubResource("BoxShape3D_tw65h")
+
+[node name="AutoVisual" type="MeshInstance3D" parent="CatchTrayRight" unique_id=851431698]
+material_override = SubResource("StandardMaterial3D_lvrsg")
+mesh = SubResource("BoxMesh_usq05")
+
+[node name="CatchTrayBack" type="StaticBody3D" parent="." unique_id=1347624435]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.36, 0.065, 0)
+collision_mask = 4294967295
+physics_material_override = SubResource("PhysicsMaterial_38v4q")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="CatchTrayBack" unique_id=1683658506]
+shape = SubResource("BoxShape3D_crxmk")
+
+[node name="AutoVisual" type="MeshInstance3D" parent="CatchTrayBack" unique_id=9123212]
+material_override = SubResource("StandardMaterial3D_2h6l2")
+mesh = SubResource("BoxMesh_akmft")
+
+[node name="CatchLabel" type="Label3D" parent="." unique_id=645558517]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.19, 0.18, 0.196)
+pixel_size = 0.0018
+modulate = Color(0.55, 0.7, 0.85, 1)
+outline_modulate = Color(0.02, 0.03, 0.05, 1)
+text = "ЛОТОК"
+font_size = 24
+outline_size = 5

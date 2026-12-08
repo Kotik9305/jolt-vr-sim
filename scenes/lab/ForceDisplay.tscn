@@ -1,0 +1,110 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://experiments/force_display.gd" id="1_igs41"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_wt7yd"]
+albedo_color = Color(0.025, 0.045, 0.07, 1)
+metallic = 0.35
+roughness = 0.3
+
+[sub_resource type="BoxMesh" id="BoxMesh_ysts0"]
+size = Vector3(0.68, 0.92, 0.045)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_pqfej"]
+shading_mode = 0
+albedo_color = Color(0.015, 0.05, 0.075, 1)
+
+[sub_resource type="QuadMesh" id="QuadMesh_3c8gf"]
+size = Vector2(0.61, 0.85)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mcy8o"]
+shading_mode = 0
+albedo_color = Color(0.3, 0.8, 1, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_xyyfj"]
+size = Vector3(0.68, 0.02, 0.01)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2fvai"]
+shading_mode = 0
+albedo_color = Color(0.3, 0.8, 1, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_wbmj2"]
+size = Vector3(0.68, 0.02, 0.01)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1bm7l"]
+shading_mode = 0
+albedo_color = Color(0.3, 0.8, 1, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_7msts"]
+size = Vector3(0.02, 0.92, 0.01)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_chpxn"]
+shading_mode = 0
+albedo_color = Color(0.3, 0.8, 1, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_dd8id"]
+size = Vector3(0.02, 0.92, 0.01)
+
+[node name="ForceDisplay" type="Node3D" unique_id=119288356]
+script = ExtResource("1_igs41")
+
+[node name="ScreenBody" type="MeshInstance3D" parent="." unique_id=1737004264]
+material_override = SubResource("StandardMaterial3D_wt7yd")
+mesh = SubResource("BoxMesh_ysts0")
+
+[node name="ScreenFace" type="MeshInstance3D" parent="." unique_id=1724511427]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.024)
+material_override = SubResource("StandardMaterial3D_pqfej")
+mesh = SubResource("QuadMesh_3c8gf")
+
+[node name="BorderTop" type="MeshInstance3D" parent="." unique_id=1630633243]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.44, 0.028)
+material_override = SubResource("StandardMaterial3D_mcy8o")
+mesh = SubResource("BoxMesh_xyyfj")
+
+[node name="BorderBottom" type="MeshInstance3D" parent="." unique_id=479728376]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.44, 0.028)
+material_override = SubResource("StandardMaterial3D_2fvai")
+mesh = SubResource("BoxMesh_wbmj2")
+
+[node name="BorderLeft" type="MeshInstance3D" parent="." unique_id=709716974]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.32, 0, 0.028)
+material_override = SubResource("StandardMaterial3D_1bm7l")
+mesh = SubResource("BoxMesh_7msts")
+
+[node name="BorderRight" type="MeshInstance3D" parent="." unique_id=1451932942]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.32, 0, 0.028)
+material_override = SubResource("StandardMaterial3D_chpxn")
+mesh = SubResource("BoxMesh_dd8id")
+
+[node name="ScreenTitle" type="Label3D" parent="." unique_id=1430145958]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.345, 0.032)
+pixel_size = 0.00125
+modulate = Color(0.4, 0.88, 1, 1)
+outline_modulate = Color(0, 0.02, 0.04, 1)
+text = "СИЛЫ НА ОБЪЕКТ"
+font_size = 30
+outline_size = 5
+
+[node name="ScreenValues" type="Label3D" parent="." unique_id=435782532]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.055, 0.032)
+pixel_size = 0.0012
+modulate = Color(0.82, 0.94, 1, 1)
+outline_modulate = Color(0, 0.02, 0.04, 1)
+text = "m 2.0 кг   α 20°   μ 0.20
+mg 19.6 Н
+N 18.4 Н
+Fтр 3.7 Н
+F 3.0 Н
+a 1.51 м/с²"
+font_size = 31
+outline_size = 5
+
+[node name="ScreenState" type="Label3D" parent="." unique_id=1614252912]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.37, 0.032)
+pixel_size = 0.0012
+modulate = Color(0.68, 0.9, 1, 1)
+outline_modulate = Color(0, 0.02, 0.04, 1)
+text = "УПОР"
+font_size = 26
+outline_size = 5

@@ -1,0 +1,170 @@
+[gd_scene format=3 uid="uid://b5y80t7ljss3j"]
+
+[ext_resource type="Script" uid="uid://bkmmieoc2yyys" path="res://experiments/force_visual.gd" id="1_ckmdv"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1xigk"]
+render_priority = 2
+no_depth_test = true
+shading_mode = 0
+albedo_color = Color(1, 0.56, 0.22, 1)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_a86f4"]
+top_radius = 0.0045
+bottom_radius = 0.0045
+height = 1.0
+radial_segments = 8
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_h7hrh"]
+top_radius = 0.0
+bottom_radius = 0.018
+height = 0.055
+radial_segments = 10
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3wus4"]
+render_priority = 2
+no_depth_test = true
+shading_mode = 0
+albedo_color = Color(0.3, 0.82, 1, 1)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_lkipk"]
+top_radius = 0.0045
+bottom_radius = 0.0045
+height = 1.0
+radial_segments = 8
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_c50mu"]
+top_radius = 0.0
+bottom_radius = 0.018
+height = 0.055
+radial_segments = 10
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_i2j17"]
+render_priority = 2
+no_depth_test = true
+shading_mode = 0
+albedo_color = Color(1, 0.36, 0.68, 1)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_jtae0"]
+top_radius = 0.0045
+bottom_radius = 0.0045
+height = 1.0
+radial_segments = 8
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_mcuot"]
+top_radius = 0.0
+bottom_radius = 0.018
+height = 0.055
+radial_segments = 10
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_omtyp"]
+render_priority = 2
+no_depth_test = true
+shading_mode = 0
+albedo_color = Color(0.45, 1, 0.56, 1)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_evkab"]
+top_radius = 0.0045
+bottom_radius = 0.0045
+height = 1.0
+radial_segments = 8
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_j8dsh"]
+top_radius = 0.0
+bottom_radius = 0.018
+height = 0.055
+radial_segments = 10
+
+[node name="ForceVisual" type="Node3D" unique_id=2055472522]
+script = ExtResource("1_ckmdv")
+
+[node name="Arrow_gravity" type="Node3D" parent="." unique_id=986970194]
+
+[node name="Shaft" type="MeshInstance3D" parent="Arrow_gravity" unique_id=1965093594]
+material_override = SubResource("StandardMaterial3D_1xigk")
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_a86f4")
+
+[node name="Head" type="MeshInstance3D" parent="Arrow_gravity" unique_id=1124390241]
+material_override = SubResource("StandardMaterial3D_1xigk")
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_h7hrh")
+
+[node name="Label" type="Label3D" parent="Arrow_gravity" unique_id=754746959]
+pixel_size = 0.0016
+billboard = 1
+no_depth_test = true
+render_priority = 3
+modulate = Color(1, 0.56, 0.22, 1)
+outline_modulate = Color(0.02, 0.03, 0.05, 1)
+text = "mg"
+font_size = 30
+outline_size = 6
+
+[node name="Arrow_normal" type="Node3D" parent="." unique_id=1082233970]
+
+[node name="Shaft" type="MeshInstance3D" parent="Arrow_normal" unique_id=483490662]
+material_override = SubResource("StandardMaterial3D_3wus4")
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_lkipk")
+
+[node name="Head" type="MeshInstance3D" parent="Arrow_normal" unique_id=1327294323]
+material_override = SubResource("StandardMaterial3D_3wus4")
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_c50mu")
+
+[node name="Label" type="Label3D" parent="Arrow_normal" unique_id=1726385840]
+pixel_size = 0.0016
+billboard = 1
+no_depth_test = true
+render_priority = 3
+modulate = Color(0.3, 0.82, 1, 1)
+outline_modulate = Color(0.02, 0.03, 0.05, 1)
+text = "N"
+font_size = 30
+outline_size = 6
+
+[node name="Arrow_friction" type="Node3D" parent="." unique_id=399275981]
+
+[node name="Shaft" type="MeshInstance3D" parent="Arrow_friction" unique_id=1232588963]
+material_override = SubResource("StandardMaterial3D_i2j17")
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_jtae0")
+
+[node name="Head" type="MeshInstance3D" parent="Arrow_friction" unique_id=802435616]
+material_override = SubResource("StandardMaterial3D_i2j17")
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_mcuot")
+
+[node name="Label" type="Label3D" parent="Arrow_friction" unique_id=488983547]
+pixel_size = 0.0016
+billboard = 1
+no_depth_test = true
+render_priority = 3
+modulate = Color(1, 0.36, 0.68, 1)
+outline_modulate = Color(0.02, 0.03, 0.05, 1)
+text = "Fтр"
+font_size = 30
+outline_size = 6
+
+[node name="Arrow_net" type="Node3D" parent="." unique_id=920891641]
+
+[node name="Shaft" type="MeshInstance3D" parent="Arrow_net" unique_id=2022058432]
+material_override = SubResource("StandardMaterial3D_omtyp")
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_evkab")
+
+[node name="Head" type="MeshInstance3D" parent="Arrow_net" unique_id=1213667258]
+material_override = SubResource("StandardMaterial3D_omtyp")
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_j8dsh")
+
+[node name="Label" type="Label3D" parent="Arrow_net" unique_id=1918131942]
+pixel_size = 0.0016
+billboard = 1
+no_depth_test = true
+render_priority = 3
+modulate = Color(0.45, 1, 0.56, 1)
+outline_modulate = Color(0.02, 0.03, 0.05, 1)
+text = "F"
+font_size = 30
+outline_size = 6

@@ -1,0 +1,83 @@
+[gd_scene format=3 uid="uid://bsayoqihtq2q5"]
+
+[ext_resource type="Script" uid="uid://d2sdgeayxafxd" path="res://scenes/barrier_field.gd" id="1_y4ub8"]
+[ext_resource type="Shader" uid="uid://cb4o23jb5rdb" path="res://shaders/barrier_hex.gdshader" id="2_3fqsd"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_nexpv"]
+render_priority = 0
+shader = ExtResource("2_3fqsd")
+shader_parameter/grid_cells = Vector2(41, 7)
+shader_parameter/proximity = 0.0
+shader_parameter/line_color = Color(0.32, 0.82, 1, 1)
+shader_parameter/line_width = 0.035
+shader_parameter/intensity = 0.9
+
+[sub_resource type="QuadMesh" id="QuadMesh_akp5n"]
+size = Vector2(14, 2.2)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_7btki"]
+render_priority = 0
+shader = ExtResource("2_3fqsd")
+shader_parameter/grid_cells = Vector2(41, 7)
+shader_parameter/proximity = 0.0
+shader_parameter/line_color = Color(0.32, 0.82, 1, 1)
+shader_parameter/line_width = 0.035
+shader_parameter/intensity = 0.9
+
+[sub_resource type="QuadMesh" id="QuadMesh_58c1r"]
+size = Vector2(14, 2.2)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_g4p2g"]
+render_priority = 0
+shader = ExtResource("2_3fqsd")
+shader_parameter/grid_cells = Vector2(35, 7)
+shader_parameter/proximity = 0.0
+shader_parameter/line_color = Color(0.32, 0.82, 1, 1)
+shader_parameter/line_width = 0.035
+shader_parameter/intensity = 0.9
+
+[sub_resource type="QuadMesh" id="QuadMesh_ox121"]
+size = Vector2(12, 2.2)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_tsj4t"]
+render_priority = 0
+shader = ExtResource("2_3fqsd")
+shader_parameter/grid_cells = Vector2(35, 7)
+shader_parameter/proximity = 0.1443227057346008
+shader_parameter/line_color = Color(0.32, 0.82, 1, 1)
+shader_parameter/line_width = 0.035
+shader_parameter/intensity = 0.9
+
+[sub_resource type="QuadMesh" id="QuadMesh_1cv2m"]
+size = Vector2(12, 2.2)
+
+[node name="BarrierField" type="Node3D" unique_id=1303146687]
+script = ExtResource("1_y4ub8")
+
+[node name="Barrier_west" type="MeshInstance3D" parent="." unique_id=1806492183]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -6, 1.13, 0)
+material_override = SubResource("ShaderMaterial_nexpv")
+cast_shadow = 0
+extra_cull_margin = 1.0
+mesh = SubResource("QuadMesh_akp5n")
+
+[node name="Barrier_east" type="MeshInstance3D" parent="." unique_id=1133997183]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 6, 1.13, 0)
+material_override = SubResource("ShaderMaterial_7btki")
+cast_shadow = 0
+extra_cull_margin = 1.0
+mesh = SubResource("QuadMesh_58c1r")
+
+[node name="Barrier_north" type="MeshInstance3D" parent="." unique_id=1353852919]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.13, -7)
+material_override = SubResource("ShaderMaterial_g4p2g")
+cast_shadow = 0
+extra_cull_margin = 1.0
+mesh = SubResource("QuadMesh_ox121")
+
+[node name="Barrier_south" type="MeshInstance3D" parent="." unique_id=126026726]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 1.13, 7)
+material_override = SubResource("ShaderMaterial_tsj4t")
+cast_shadow = 0
+extra_cull_margin = 1.0
+mesh = SubResource("QuadMesh_1cv2m")

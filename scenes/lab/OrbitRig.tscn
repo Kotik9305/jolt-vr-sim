@@ -1,0 +1,10 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://player/orbit_rig.gd" id="1_njmio"]
+
+[node name="OrbitRig" type="Node3D" unique_id=1799394481]
+script = ExtResource("1_njmio")
+
+[node name="OrbitCamera" type="Camera3D" parent="." unique_id=1535468784]
+physics_interpolation_mode = 2
+fov = 58.0

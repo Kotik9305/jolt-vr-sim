@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ExperimentPreset" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://experiments/experiment_preset.gd" id="1_preset"]
+
+[resource]
+script = ExtResource("1_preset")
+id = "stone"
+title = "Каменный брусок"
+short_title = "КАМЕНЬ"
+size = Vector3(0.2, 0.14, 0.18)
+mass = 3.2
+friction = 0.32
+color = Color(0.46, 0.47, 0.52, 1)

@@ -1,0 +1,275 @@
+[gd_scene format=3 uid="uid://q5fhot1lpy2d"]
+
+[ext_resource type="Script" uid="uid://buyd2lwr2ayh1" path="res://interaction/object_shelf.gd" id="1_owyld"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_16076"]
+friction = 0.8
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_nnove"]
+size = Vector3(2.32, 0.08, 0.6)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_dn3gk"]
+albedo_color = Color(0.22, 0.25, 0.31, 1)
+roughness = 0.72
+
+[sub_resource type="BoxMesh" id="BoxMesh_vu5cc"]
+size = Vector3(2.32, 0.08, 0.6)
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_ghmcx"]
+friction = 0.75
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_csy61"]
+size = Vector3(2.32, 0.06, 0.58)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gux6j"]
+albedo_color = Color(0.34, 0.3, 0.27, 1)
+roughness = 0.72
+
+[sub_resource type="BoxMesh" id="BoxMesh_siu5q"]
+size = Vector3(2.32, 0.06, 0.58)
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_4j1m5"]
+friction = 0.65
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_y7kkr"]
+size = Vector3(2.32, 1.45, 0.06)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_smmoq"]
+albedo_color = Color(0.08, 0.12, 0.17, 1)
+roughness = 0.72
+
+[sub_resource type="BoxMesh" id="BoxMesh_ejyv8"]
+size = Vector3(2.32, 1.45, 0.06)
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_c41ax"]
+friction = 0.65
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_7f7oi"]
+size = Vector3(0.07, 1.95, 0.07)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_o81gj"]
+albedo_color = Color(0.12, 0.16, 0.21, 1)
+roughness = 0.72
+
+[sub_resource type="BoxMesh" id="BoxMesh_6asws"]
+size = Vector3(0.07, 1.95, 0.07)
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_revnd"]
+friction = 0.65
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_23rsh"]
+size = Vector3(0.07, 1.95, 0.07)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7ltlj"]
+albedo_color = Color(0.12, 0.16, 0.21, 1)
+roughness = 0.72
+
+[sub_resource type="BoxMesh" id="BoxMesh_0rost"]
+size = Vector3(0.07, 1.95, 0.07)
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_gdl2f"]
+friction = 0.65
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1rvm3"]
+size = Vector3(2.32, 0.16, 0.07)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_l3e7b"]
+albedo_color = Color(0.08, 0.13, 0.19, 1)
+roughness = 0.72
+
+[sub_resource type="BoxMesh" id="BoxMesh_27jks"]
+size = Vector3(2.32, 0.16, 0.07)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_crv3i"]
+shading_mode = 0
+albedo_color = Color(0.2, 0.7, 0.9, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_ed6gg"]
+size = Vector3(0.32, 0.012, 0.055)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hnegc"]
+shading_mode = 0
+albedo_color = Color(0.2, 0.7, 0.9, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_5adw8"]
+size = Vector3(0.32, 0.012, 0.055)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xte7a"]
+shading_mode = 0
+albedo_color = Color(0.2, 0.7, 0.9, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_vw2in"]
+size = Vector3(0.32, 0.012, 0.055)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_td0s4"]
+shading_mode = 0
+albedo_color = Color(0.2, 0.7, 0.9, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_51li6"]
+size = Vector3(0.32, 0.012, 0.055)
+
+[node name="ObjectShelf" type="Node3D" unique_id=1467860892]
+script = ExtResource("1_owyld")
+
+[node name="ShelfBase" type="StaticBody3D" parent="." unique_id=838854107]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.04, 0)
+collision_mask = 4294967295
+physics_material_override = SubResource("PhysicsMaterial_16076")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ShelfBase" unique_id=1665760509]
+shape = SubResource("BoxShape3D_nnove")
+
+[node name="AutoVisual" type="MeshInstance3D" parent="ShelfBase" unique_id=143755385]
+material_override = SubResource("StandardMaterial3D_dn3gk")
+mesh = SubResource("BoxMesh_vu5cc")
+
+[node name="ShelfBoard" type="StaticBody3D" parent="." unique_id=1461005850]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.98, -0.02)
+collision_mask = 4294967295
+physics_material_override = SubResource("PhysicsMaterial_ghmcx")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ShelfBoard" unique_id=498122840]
+shape = SubResource("BoxShape3D_csy61")
+
+[node name="AutoVisual" type="MeshInstance3D" parent="ShelfBoard" unique_id=492141291]
+material_override = SubResource("StandardMaterial3D_gux6j")
+mesh = SubResource("BoxMesh_siu5q")
+
+[node name="ShelfBack" type="StaticBody3D" parent="." unique_id=1444725011]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.12, -0.31)
+collision_mask = 4294967295
+physics_material_override = SubResource("PhysicsMaterial_4j1m5")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ShelfBack" unique_id=214776591]
+shape = SubResource("BoxShape3D_y7kkr")
+
+[node name="AutoVisual" type="MeshInstance3D" parent="ShelfBack" unique_id=1027869065]
+material_override = SubResource("StandardMaterial3D_smmoq")
+mesh = SubResource("BoxMesh_ejyv8")
+
+[node name="ShelfPostL" type="StaticBody3D" parent="." unique_id=1441712234]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.12, 1, -0.3)
+collision_mask = 4294967295
+physics_material_override = SubResource("PhysicsMaterial_c41ax")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ShelfPostL" unique_id=1374041427]
+shape = SubResource("BoxShape3D_7f7oi")
+
+[node name="AutoVisual" type="MeshInstance3D" parent="ShelfPostL" unique_id=1211491023]
+material_override = SubResource("StandardMaterial3D_o81gj")
+mesh = SubResource("BoxMesh_6asws")
+
+[node name="ShelfPostR" type="StaticBody3D" parent="." unique_id=1023149449]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.12, 1, -0.3)
+collision_mask = 4294967295
+physics_material_override = SubResource("PhysicsMaterial_revnd")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ShelfPostR" unique_id=483732176]
+shape = SubResource("BoxShape3D_23rsh")
+
+[node name="AutoVisual" type="MeshInstance3D" parent="ShelfPostR" unique_id=538451651]
+material_override = SubResource("StandardMaterial3D_7ltlj")
+mesh = SubResource("BoxMesh_0rost")
+
+[node name="ShelfHeader" type="StaticBody3D" parent="." unique_id=229453862]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.94, -0.31)
+collision_mask = 4294967295
+physics_material_override = SubResource("PhysicsMaterial_gdl2f")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ShelfHeader" unique_id=2043332119]
+shape = SubResource("BoxShape3D_1rvm3")
+
+[node name="AutoVisual" type="MeshInstance3D" parent="ShelfHeader" unique_id=1841967899]
+material_override = SubResource("StandardMaterial3D_l3e7b")
+mesh = SubResource("BoxMesh_27jks")
+
+[node name="ShelfHeaderLabel" type="Label3D" parent="." unique_id=1452010602]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.94, -0.265)
+pixel_size = 0.0021
+modulate = Color(0.45, 0.82, 1, 1)
+outline_modulate = Color(0.01, 0.03, 0.06, 1)
+text = "СМЕННЫЕ ОБРАЗЦЫ"
+outline_size = 7
+
+[node name="ShelfHint" type="Label3D" parent="." unique_id=290707084]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0.080742, 0.20270512)
+pixel_size = 0.0018
+modulate = Color(0.55, 0.68, 0.82, 1)
+outline_modulate = Color(0.01, 0.03, 0.06, 1)
+text = "ЛКМ — взять и отнести к датчику A"
+font_size = 24
+outline_size = 5
+
+[node name="Slots" type="Node3D" parent="." unique_id=1117887486]
+
+[node name="Slot_wood" type="Node3D" parent="Slots" unique_id=209816694]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.78, 0, -0.02)
+
+[node name="Label" type="Label3D" parent="Slots/Slot_wood" unique_id=1759057237]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.27, -0.24800014)
+pixel_size = 0.0017
+modulate = Color(0.68, 0.8, 0.92, 1)
+outline_modulate = Color(0.01, 0.03, 0.06, 1)
+text = "ДЕРЕВО"
+font_size = 23
+outline_size = 5
+
+[node name="Indicator" type="MeshInstance3D" parent="Slots/Slot_wood" unique_id=279730662]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.013, 0.23000002)
+material_override = SubResource("StandardMaterial3D_crv3i")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_ed6gg")
+
+[node name="Slot_steel" type="Node3D" parent="Slots" unique_id=1160548957]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.26, 0, -0.02)
+
+[node name="Label" type="Label3D" parent="Slots/Slot_steel" unique_id=185747593]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.27, -0.24800014)
+pixel_size = 0.0017
+modulate = Color(0.68, 0.8, 0.92, 1)
+outline_modulate = Color(0.01, 0.03, 0.06, 1)
+text = "СТАЛЬ"
+font_size = 23
+outline_size = 5
+
+[node name="Indicator" type="MeshInstance3D" parent="Slots/Slot_steel" unique_id=1387029407]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.013, 0.23000002)
+material_override = SubResource("StandardMaterial3D_hnegc")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_5adw8")
+
+[node name="Slot_plastic" type="Node3D" parent="Slots" unique_id=95203415]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.26, 0, -0.02)
+
+[node name="Label" type="Label3D" parent="Slots/Slot_plastic" unique_id=1473150594]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.27, -0.24800014)
+pixel_size = 0.0017
+modulate = Color(0.68, 0.8, 0.92, 1)
+outline_modulate = Color(0.01, 0.03, 0.06, 1)
+text = "ПЛАСТИК"
+font_size = 23
+outline_size = 5
+
+[node name="Indicator" type="MeshInstance3D" parent="Slots/Slot_plastic" unique_id=1107152024]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.013, 0.23000002)
+material_override = SubResource("StandardMaterial3D_xte7a")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_vw2in")
+
+[node name="Slot_stone" type="Node3D" parent="Slots" unique_id=1412792208]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.78, 0, -0.02)
+
+[node name="Label" type="Label3D" parent="Slots/Slot_stone" unique_id=478001616]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.27, -0.24800014)
+pixel_size = 0.0017
+modulate = Color(0.68, 0.8, 0.92, 1)
+outline_modulate = Color(0.01, 0.03, 0.06, 1)
+text = "КАМЕНЬ"
+font_size = 23
+outline_size = 5
+
+[node name="Indicator" type="MeshInstance3D" parent="Slots/Slot_stone" unique_id=1517022777]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.013, 0.23000002)
+material_override = SubResource("StandardMaterial3D_td0s4")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_51li6")

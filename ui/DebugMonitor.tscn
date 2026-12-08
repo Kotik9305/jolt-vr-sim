@@ -1,0 +1,82 @@
+[gd_scene format=3 uid="uid://ce85rsfc5m5xv"]
+
+[ext_resource type="Script" uid="uid://culx1hho2wswc" path="res://ui/debug_monitor.gd" id="1_6u4uc"]
+[ext_resource type="Script" uid="uid://6gaqa1db8ip4" path="res://ui/frame_graph.gd" id="2_f2o5v"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_olvk8"]
+content_margin_left = 16.0
+content_margin_top = 12.0
+content_margin_right = 16.0
+content_margin_bottom = 12.0
+bg_color = Color(0.035, 0.05, 0.075, 0.93)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.3, 0.45, 0.6, 0.55)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="SystemFont" id="SystemFont_yknfb"]
+font_names = PackedStringArray("JetBrains Mono", "Cascadia Mono", "Consolas", "DejaVu Sans Mono", "monospace")
+subpixel_positioning = 0
+
+[node name="DebugMonitor" type="Control" unique_id=690367548]
+unique_name_in_owner = true
+process_mode = 3
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1_6u4uc")
+
+[node name="Panel" type="PanelContainer" parent="." unique_id=1638323161]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 24.0
+offset_top = 76.0
+offset_right = 584.0
+offset_bottom = 334.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_olvk8")
+
+[node name="StatsBox" type="VBoxContainer" parent="Panel" unique_id=1330544134]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="MonitorTitle" type="Label" parent="Panel/StatsBox" unique_id=1965122335]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.42, 0.8, 1, 1)
+theme_override_fonts/font = SubResource("SystemFont_yknfb")
+theme_override_font_sizes/font_size = 14
+text = "F3 · СТАБИЛЬНОСТЬ"
+
+[node name="Stats" type="Label" parent="Panel/StatsBox" unique_id=1750793227]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.9, 0.94, 0.98, 1)
+theme_override_fonts/font = SubResource("SystemFont_yknfb")
+theme_override_font_sizes/font_size = 12
+
+[node name="FrameGraph" type="Control" parent="Panel/StatsBox" unique_id=526647338]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(420, 58)
+layout_mode = 2
+mouse_filter = 2
+script = ExtResource("2_f2o5v")
+
+[node name="MonitorHint" type="Label" parent="Panel/StatsBox" unique_id=989190062]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.62, 0.7, 0.8, 1)
+theme_override_fonts/font = SubResource("SystemFont_yknfb")
+theme_override_font_sizes/font_size = 11
+text = "F3 — скрыть   ·   F4 — V-Sync"

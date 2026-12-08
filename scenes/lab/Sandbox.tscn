@@ -1,0 +1,144 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://core/lab_body.gd" id="1_q4knb"]
+[ext_resource type="Script" path="res://scenes/sandbox.gd" id="2_sandbox"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_yb5qt"]
+friction = 0.55
+bounce = 0.03
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1rvtb"]
+size = Vector3(0.22, 0.22, 0.22)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1nsi6"]
+albedo_color = Color(0.24, 0.68, 0.62, 1)
+roughness = 0.72
+
+[sub_resource type="BoxMesh" id="BoxMesh_3tq2u"]
+size = Vector3(0.22, 0.22, 0.22)
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_aps7r"]
+friction = 0.55
+bounce = 0.03
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_uwtsa"]
+size = Vector3(0.3, 0.3, 0.3)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_sfwgw"]
+albedo_color = Color(0.9, 0.55, 0.22, 1)
+roughness = 0.72
+
+[sub_resource type="BoxMesh" id="BoxMesh_ny12x"]
+size = Vector3(0.3, 0.3, 0.3)
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_64fqy"]
+friction = 0.45
+bounce = 0.25
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_opym1"]
+radius = 0.13
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qrsv6"]
+albedo_color = Color(0.35, 0.55, 0.95, 1)
+roughness = 0.72
+
+[sub_resource type="SphereMesh" id="SphereMesh_wytl4"]
+radius = 0.13
+height = 0.26
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_8pnjv"]
+friction = 0.55
+bounce = 0.03
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5kgfh"]
+size = Vector3(0.4, 0.4, 0.4)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_e7xht"]
+albedo_color = Color(0.28, 0.3, 0.34, 1)
+roughness = 0.72
+
+[sub_resource type="BoxMesh" id="BoxMesh_p0b64"]
+size = Vector3(0.4, 0.4, 0.4)
+
+[node name="SandboxRoot" type="Node3D" unique_id=161316292]
+script = ExtResource("2_sandbox")
+
+[node name="Куб" type="RigidBody3D" parent="." unique_id=1471822523]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.3500001, 1.01, 0.019999996)
+collision_mask = 4294967295
+mass = 2.0
+physics_material_override = SubResource("PhysicsMaterial_yb5qt")
+continuous_cd = true
+linear_damp_mode = 1
+angular_damp_mode = 1
+angular_damp = 0.05
+script = ExtResource("1_q4knb")
+friction = 0.55
+restitution = 0.03
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Куб" unique_id=1233195394]
+shape = SubResource("BoxShape3D_1rvtb")
+
+[node name="AutoVisual" type="MeshInstance3D" parent="Куб" unique_id=1917486609]
+material_override = SubResource("StandardMaterial3D_1nsi6")
+mesh = SubResource("BoxMesh_3tq2u")
+
+[node name="Брусок" type="RigidBody3D" parent="." unique_id=1126484764]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.8500001, 1.05, 0.4)
+collision_mask = 4294967295
+mass = 8.0
+physics_material_override = SubResource("PhysicsMaterial_aps7r")
+continuous_cd = true
+linear_damp_mode = 1
+angular_damp_mode = 1
+angular_damp = 0.05
+script = ExtResource("1_q4knb")
+friction = 0.55
+restitution = 0.03
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Брусок" unique_id=303133204]
+shape = SubResource("BoxShape3D_uwtsa")
+
+[node name="AutoVisual" type="MeshInstance3D" parent="Брусок" unique_id=344014586]
+material_override = SubResource("StandardMaterial3D_sfwgw")
+mesh = SubResource("BoxMesh_ny12x")
+
+[node name="Шар" type="RigidBody3D" parent="." unique_id=111092068]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.25, 1.03, -0.03999999)
+collision_mask = 4294967295
+physics_material_override = SubResource("PhysicsMaterial_64fqy")
+continuous_cd = true
+linear_damp_mode = 1
+angular_damp_mode = 1
+angular_damp = 0.05
+script = ExtResource("1_q4knb")
+shape_type = 1
+friction = 0.45
+restitution = 0.25
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Шар" unique_id=986830870]
+shape = SubResource("SphereShape3D_opym1")
+
+[node name="AutoVisual" type="MeshInstance3D" parent="Шар" unique_id=2116870442]
+material_override = SubResource("StandardMaterial3D_qrsv6")
+mesh = SubResource("SphereMesh_wytl4")
+
+[node name="Тяжёлый куб" type="RigidBody3D" parent="." unique_id=1381134945]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.5800002, 1.1, 0.4)
+collision_mask = 4294967295
+mass = 55.0
+physics_material_override = SubResource("PhysicsMaterial_8pnjv")
+continuous_cd = true
+linear_damp_mode = 1
+angular_damp_mode = 1
+angular_damp = 0.05
+script = ExtResource("1_q4knb")
+friction = 0.55
+restitution = 0.03
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Тяжёлый куб" unique_id=1741406890]
+shape = SubResource("BoxShape3D_5kgfh")
+
+[node name="AutoVisual" type="MeshInstance3D" parent="Тяжёлый куб" unique_id=320888160]
+material_override = SubResource("StandardMaterial3D_e7xht")
+mesh = SubResource("BoxMesh_p0b64")

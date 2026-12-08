@@ -1,0 +1,204 @@
+[gd_scene format=3 uid="uid://decl0kcf44w0s"]
+
+[ext_resource type="Script" uid="uid://cbxybl2vc5k8" path="res://interaction/workstation.gd" id="1_qbbjr"]
+[ext_resource type="PackedScene" uid="uid://2rnkimcl0uqq" path="res://scenes/lab/InclineExperiment.tscn" id="2_hqdrf"]
+[ext_resource type="PackedScene" path="res://scenes/lab/ForceDisplay.tscn" id="4_qtbly"]
+[ext_resource type="PackedScene" uid="uid://b5y80t7ljss3j" path="res://scenes/lab/ForceVisual.tscn" id="6_8kbhe"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_vit1c"]
+friction = 0.8
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_obgwu"]
+size = Vector3(1.15, 0.86, 0.58)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4ii1t"]
+albedo_color = Color(0.39, 0.429, 0.4836, 1)
+roughness = 0.72
+
+[sub_resource type="BoxMesh" id="BoxMesh_1tar4"]
+size = Vector3(1.15, 0.86, 0.58)
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_mrdep"]
+friction = 0.8
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hwiud"]
+size = Vector3(1.95, 0.08, 1.02)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rtkf8"]
+albedo_color = Color(0.5, 0.55, 0.62, 1)
+roughness = 0.72
+
+[sub_resource type="BoxMesh" id="BoxMesh_d76xs"]
+size = Vector3(1.95, 0.08, 1.02)
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_vkcvw"]
+friction = 0.6
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_7fnim"]
+size = Vector3(1.75, 0.46, 0.03)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vtpvt"]
+albedo_color = Color(0.08, 0.13, 0.2, 1)
+roughness = 0.72
+
+[sub_resource type="BoxMesh" id="BoxMesh_q00v4"]
+size = Vector3(1.75, 0.46, 0.03)
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_5w8ql"]
+friction = 0.6
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_m3ifr"]
+size = Vector3(0.045, 1.08, 0.045)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xirq2"]
+albedo_color = Color(0.16, 0.19, 0.24, 1)
+roughness = 0.72
+
+[sub_resource type="BoxMesh" id="BoxMesh_yumyl"]
+size = Vector3(0.045, 1.08, 0.045)
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_6khou"]
+friction = 0.6
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_b8vst"]
+size = Vector3(0.045, 1.08, 0.045)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0fqwx"]
+albedo_color = Color(0.16, 0.19, 0.24, 1)
+roughness = 0.72
+
+[sub_resource type="BoxMesh" id="BoxMesh_e7jur"]
+size = Vector3(0.045, 1.08, 0.045)
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_6tjnb"]
+friction = 0.7
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_36o51"]
+size = Vector3(0.36, 0.05, 0.36)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_cvbdo"]
+albedo_color = Color(0.14, 0.17, 0.22, 1)
+roughness = 0.72
+
+[sub_resource type="BoxMesh" id="BoxMesh_koxvn"]
+size = Vector3(0.36, 0.05, 0.36)
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_whhqy"]
+friction = 0.6
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_btjjj"]
+size = Vector3(0.055, 1.24, 0.055)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8ut0f"]
+albedo_color = Color(0.16, 0.19, 0.24, 1)
+roughness = 0.72
+
+[sub_resource type="BoxMesh" id="BoxMesh_1wu36"]
+size = Vector3(0.055, 1.24, 0.055)
+
+[node name="InclineStand" type="Node3D" unique_id=1958239133]
+script = ExtResource("1_qbbjr")
+
+[node name="Pedestal" type="StaticBody3D" parent="." unique_id=1008628461]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.43, 0)
+collision_mask = 4294967295
+physics_material_override = SubResource("PhysicsMaterial_vit1c")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Pedestal" unique_id=1680890317]
+shape = SubResource("BoxShape3D_obgwu")
+
+[node name="AutoVisual" type="MeshInstance3D" parent="Pedestal" unique_id=1159584456]
+material_override = SubResource("StandardMaterial3D_4ii1t")
+mesh = SubResource("BoxMesh_1tar4")
+
+[node name="TableTop" type="StaticBody3D" parent="." unique_id=2083130167]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
+collision_mask = 4294967295
+physics_material_override = SubResource("PhysicsMaterial_mrdep")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="TableTop" unique_id=1126432442]
+shape = SubResource("BoxShape3D_hwiud")
+
+[node name="AutoVisual" type="MeshInstance3D" parent="TableTop" unique_id=1030841444]
+material_override = SubResource("StandardMaterial3D_rtkf8")
+mesh = SubResource("BoxMesh_d76xs")
+
+[node name="SignPlate" type="StaticBody3D" parent="." unique_id=250800074]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.24, -0.52)
+collision_mask = 4294967295
+physics_material_override = SubResource("PhysicsMaterial_vkcvw")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="SignPlate" unique_id=1953380073]
+shape = SubResource("BoxShape3D_7fnim")
+
+[node name="AutoVisual" type="MeshInstance3D" parent="SignPlate" unique_id=491627807]
+material_override = SubResource("StandardMaterial3D_vtpvt")
+mesh = SubResource("BoxMesh_q00v4")
+
+[node name="SignPostL" type="StaticBody3D" parent="." unique_id=1207269830]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.68, 1.48, -0.49)
+collision_mask = 4294967295
+physics_material_override = SubResource("PhysicsMaterial_5w8ql")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="SignPostL" unique_id=947381031]
+shape = SubResource("BoxShape3D_m3ifr")
+
+[node name="AutoVisual" type="MeshInstance3D" parent="SignPostL" unique_id=1762180011]
+material_override = SubResource("StandardMaterial3D_xirq2")
+mesh = SubResource("BoxMesh_yumyl")
+
+[node name="SignPostR" type="StaticBody3D" parent="." unique_id=1734951612]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.68, 1.48, -0.49)
+collision_mask = 4294967295
+physics_material_override = SubResource("PhysicsMaterial_6khou")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="SignPostR" unique_id=1045546701]
+shape = SubResource("BoxShape3D_b8vst")
+
+[node name="AutoVisual" type="MeshInstance3D" parent="SignPostR" unique_id=998547490]
+material_override = SubResource("StandardMaterial3D_0fqwx")
+mesh = SubResource("BoxMesh_e7jur")
+
+[node name="Sign" type="Label3D" parent="." unique_id=971755869]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.24, -0.5)
+pixel_size = 0.0024
+outline_modulate = Color(0.03, 0.05, 0.09, 1)
+text = "Наклонная плоскость
+Опыт с бруском"
+font_size = 44
+outline_size = 8
+
+[node name="InclineExperiment" parent="." unique_id=1664524771 instance=ExtResource("2_hqdrf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.62, 0.94, 0.06)
+
+[node name="DisplayBase" type="StaticBody3D" parent="." unique_id=1705232412]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.34, 0.025, -0.16)
+collision_mask = 4294967295
+physics_material_override = SubResource("PhysicsMaterial_6tjnb")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="DisplayBase" unique_id=59242582]
+shape = SubResource("BoxShape3D_36o51")
+
+[node name="AutoVisual" type="MeshInstance3D" parent="DisplayBase" unique_id=118774993]
+material_override = SubResource("StandardMaterial3D_cvbdo")
+mesh = SubResource("BoxMesh_koxvn")
+
+[node name="DisplayPole" type="StaticBody3D" parent="." unique_id=1375858931]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.34, 0.65, -0.16)
+collision_mask = 4294967295
+physics_material_override = SubResource("PhysicsMaterial_whhqy")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="DisplayPole" unique_id=8538485]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.7, 0, 0, 0)
+shape = SubResource("BoxShape3D_btjjj")
+
+[node name="AutoVisual" type="MeshInstance3D" parent="DisplayPole" unique_id=426482036]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.7, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_8ut0f")
+mesh = SubResource("BoxMesh_1wu36")
+
+[node name="ForceDisplay" parent="." unique_id=119288356 instance=ExtResource("4_qtbly")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.34, 1.66, -0.16)
+
+[node name="ForceVisual" parent="." unique_id=2055472522 instance=ExtResource("6_8kbhe")]
+visible = false

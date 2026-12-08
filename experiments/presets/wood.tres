@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ExperimentPreset" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://experiments/experiment_preset.gd" id="1_preset"]
+
+[resource]
+script = ExtResource("1_preset")
+id = "wood"
+title = "Деревянный брусок"
+short_title = "ДЕРЕВО"
+size = Vector3(0.18, 0.12, 0.16)
+mass = 2.0
+friction = 0.2
+color = Color(0.9, 0.55, 0.22, 1)

@@ -1,0 +1,22 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://player/fps_rig.gd" id="1_u7pao"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_nwnty"]
+radius = 0.34
+height = 1.75
+
+[node name="Player" type="CharacterBody3D" unique_id=1019998834]
+collision_mask = 4294967295
+floor_max_angle = 0.87266463
+floor_snap_length = 0.2
+script = ExtResource("1_u7pao")
+
+[node name="PlayerCollision" type="CollisionShape3D" parent="." unique_id=435989941]
+shape = SubResource("CapsuleShape3D_nwnty")
+
+[node name="Camera" type="Camera3D" parent="." unique_id=1107736237]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.775, 0)
+current = true
+fov = 72.0
